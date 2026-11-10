@@ -23,14 +23,14 @@ main = hakyllWith config $ do
         route idRoute
         compile copyFileCompiler
 
-    match (fromList ["contact.lhs", "links.lhs", "projects.lhs"]) $ do
+    match (fromList ["contact.md", "links.md", "projects.md"]) $ do
         route $ setExtension "html"
         compile $
             pandocCompiler
                 >>= loadAndApplyTemplate "templates/default.html" defaultContext
                 >>= relativizeUrls
 
-    match "index.lhs" $ do
+    match "index.md" $ do
         route $ constRoute "index.html"
         compile $ do
             posts <- recentFirst =<< loadAll "posts/*"
