@@ -2,6 +2,10 @@
 title: contact
 ---
 
+```agda
+module Contact where
+```
+
 You can reach me at the following:
 
 |              |     |                                                                            |

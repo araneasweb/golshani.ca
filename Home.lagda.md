@@ -2,6 +2,10 @@
 title: home
 ---
 
+```agda
+module Home where
+```
+
 Heya :D I'm Anahita &mdash; a fourth-year computer science student at UBC. I'm a
 big fan of programming languages and type theory. I also really like
 functional programming.

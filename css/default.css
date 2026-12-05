@@ -93,7 +93,7 @@ main {
 }
 
 h1 {
-  font-size: 2.4rem;
+  font-size: 2.2rem;
   color: var(--lavender);
   padding-bottom: 5px;
 }
@@ -180,4 +180,71 @@ article .header {
   .logo a {
     float: left;
   }
+}
+
+div.sourceCode {
+  background: var(--mantle);
+  border: 1px solid var(--surface0);
+  border-radius: 6px;
+  padding: 1.2rem 1.6rem;
+  overflow-x: auto;
+}
+pre.sourceCode {
+  margin: 0;
+  line-height: 1.5;
+}
+:not(pre) > code {
+  background: var(--surface0);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+}
+h1.module-title code {
+  background: none;
+  padding: 0;
+}
+
+code.sourceCode span.kw,
+code.sourceCode span.cf,
+code.sourceCode span.im {
+  color: var(--mauve);
+}
+code.sourceCode span.dt,
+code.sourceCode span.at {
+  color: var(--yellow);
+}
+code.sourceCode span.fu {
+  color: var(--blue);
+}
+code.sourceCode span.op,
+code.sourceCode span.ot {
+  color: var(--sky);
+}
+code.sourceCode span.st,
+code.sourceCode span.ch,
+code.sourceCode span.vs,
+code.sourceCode span.ss {
+  color: var(--green);
+}
+code.sourceCode span.dv,
+code.sourceCode span.bn,
+code.sourceCode span.fl,
+code.sourceCode span.cn,
+code.sourceCode span.bu {
+  color: var(--peach);
+}
+code.sourceCode span.pp,
+code.sourceCode span.sc {
+  color: var(--pink);
+}
+code.sourceCode span.co,
+code.sourceCode span.do,
+code.sourceCode span.an,
+code.sourceCode span.cv,
+code.sourceCode span.in {
+  color: var(--overlay2);
+  font-style: italic;
+}
+code.sourceCode span.er,
+code.sourceCode span.al {
+  color: var(--red);
 }

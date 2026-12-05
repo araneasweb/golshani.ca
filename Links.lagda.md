@@ -2,6 +2,10 @@
 title: links
 ---
 
+```agda
+module Links where
+```
+
 **My lovely friends**:
 
 |                      |                                                                |

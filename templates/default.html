@@ -32,8 +32,9 @@
     </header>
 
     <main role="main">
+      $if(hideTitle)$$else$
       <h1>$title$</h1>
-      $body$
+      $endif$ $body$
     </main>
 
     <footer>
