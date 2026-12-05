@@ -44,7 +44,7 @@ main = hakyllWith config $ do
                     >>= loadAndApplyTemplate "templates/default.html" lagdaCtx
                     >>= relativizeUrls
 
-    match "index.md" $ do
+    match "Home.lagda.md" $ do
         route $ constRoute "index.html"
         compile $ do
             posts <- recentFirst =<< loadAll "posts/*"
